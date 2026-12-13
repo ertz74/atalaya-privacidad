@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atalaya · Política de privacidad / Privacy policy / Politique de confidentialité</title>
+<style>
+  :root { --navy:#0B1F3A; --gold:#F5B700; --ink:#1c2430; --muted:#5b6675; --line:#d9dee6; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); margin: 0; line-height: 1.6; }
+  header { background: var(--navy); color: #fff; padding: 20px; }
+  header a { color: var(--gold); }
+  main { max-width: 820px; margin: 0 auto; padding: 8px 20px 60px; }
+  h1 { font-size: 1.7rem; margin-top: 2rem; }
+  h2 { font-size: 1.2rem; margin-top: 1.6rem; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+  th { background: #f2f4f7; }
+  code { background: #f2f4f7; padding: 1px 4px; border-radius: 4px; }
+  hr { margin: 3rem 0; border: 0; border-top: 2px solid var(--line); }
+</style>
+</head>
+<body>
+<header><strong>Atalaya</strong> · <a href="#es">Español</a> · <a href="#en">English</a> · <a href="#fr">Français</a> · <a href="#ca">Català</a> · <a href="#de">Deutsch</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#id">Bahasa Indonesia</a></header>
+<main>
+<div lang="es">
+<h1 id="es">Política de privacidad de Atalaya</h1>
+<p>Última actualización: 13 de diciembre de 2026 · Se aplica a Atalaya 0.2.0 para Android, Linux y Windows.</p>
+<p>Atalaya es una app para apuntar y calcular tus inversiones en acciones, fondos, ETF y criptomonedas. Está hecha para que <strong>tus datos se queden contigo</strong>. Esta política explica, en palabras sencillas, qué se guarda, dónde y cuándo sale algo de tu aparato.</p>
+<h2>1. Quién es el responsable</h2>
+<ul>
+<li>Responsable: jon-niu, programador de Atalaya.</li>
+<li>Contacto: <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Resumen</h2>
+<ul>
+<li><strong>Sin cuenta, sin publicidad y sin herramientas de análisis o rastreo.</strong> Atalaya no vende tus datos ni los usa para publicidad; solo salen los códigos de tus valores (y lo que buscas) hacia los servicios de precios, si los activas (apartado 4, punto 7).</li>
+<li><strong>Todo se guarda solo en tu aparato, cifrado.</strong> No hay ningún servidor de Atalaya.</li>
+<li><strong>Nada sale sin que tú lo hayas decidido:</strong> abrir el correo, compartir un archivo o una copia, o sincronizar con tus propios aparatos dentro de tu wifi. Una vez que vinculas dos aparatos, se sincronizan solos (sin preguntar cada vez) cuando están en la misma wifi. La única excepción son los <strong>precios por internet</strong> (apartado 4, punto 7): solo después de que pulses «Activar» en el aviso de la primera vez; entonces salen solos, solo con el código del valor y lo que buscas (nunca tus cantidades ni tus operaciones), y se apagan con un interruptor.</li>
+</ul>
+<h2>3. Qué datos guarda Atalaya y dónde</h2>
+<table><thead><tr><th>Datos</th><th>Dónde se guardan</th><th>Cómo se protegen</th></tr></thead><tbody>
+<tr><td>Carteras, valores, operaciones, gastos, notas y precios que apuntas</td><td>Solo en tu aparato</td><td>Cifrados con AES-256 (AES-GCM). La llave está en el llavero seguro del sistema (Android Keystore; en Linux, el llavero de la sesión). Si un ordenador no tiene llavero, la llave se guarda en un archivo que solo tu usuario puede leer, y la app te lo avisa.</td></tr>
+<tr><td>Perfil (tu nombre o el de tu empresa, y tu logo)</td><td>Solo en tu aparato</td><td>Cifrado junto con lo demás. El logo se guarda en pequeño y sin los datos de la foto (ubicación, cámara).</td></tr>
+<tr><td>Copias automáticas</td><td>Solo en tu aparato</td><td>Cifradas con la misma llave. Se guardan las 5 últimas, y aparte las hechas antes de restaurar, borrar o importar.</td></tr>
+<tr><td>Ajustes (idioma, tema, tamaño de letra, ayuda)</td><td>Solo en tu aparato</td><td>Preferencias del sistema; no contienen datos de tus inversiones.</td></tr>
+<tr><td>PIN del bloqueo (si lo enciendes)</td><td>Solo en tu aparato</td><td>Nunca en claro: solo un resumen PBKDF2 con sal.</td></tr>
+</tbody></table>
+<p>En Android, Atalaya <strong>excluye sus datos de la copia en la nube de Google y de la transferencia entre aparatos</strong>, porque la llave no puede salir del móvil. Por eso, para cambiar de móvil, usa la <strong>copia con contraseña</strong>.</p>
+<h2>4. Cuándo sale algo de tu aparato</h2>
+<ol>
+<li><strong>Sincronizar con tus aparatos.</strong> Si vinculas tu móvil y tu ordenador (con un código de 6 cifras), tus datos viajan <strong>directamente de un aparato al otro, dentro de tu wifi</strong>, cifrados de punta a punta. <strong>No pasan por internet ni por ningún servidor</strong>, y no hace falta cuenta. Por eso Atalaya pide en Android el permiso de red.</li>
+</ol>
+<p>   <strong>Qué se ve en tu red:</strong> tras vincular, los aparatos se sincronizan solos cuando están en la misma wifi. Mientras la pantalla Sincronizar está abierta, el nombre del aparato (el modelo del móvil o el nombre del ordenador) se anuncia en tu red local para que el otro lo encuentre. En el ordenador, Atalaya escucha en un puerto de la red local solo mientras hay aparatos vinculados o la pantalla Sincronizar está abierta, y solo acepta direcciones de redes privadas. «Borrar todos mis datos» olvida también los aparatos vinculados.</p>
+<ol>
+<li><strong>Copia con contraseña.</strong> Si la guardas o la compartes, es un archivo <code>.atalaya</code> cifrado con la contraseña que eliges. Tú decides dónde va (una carpeta, tu correo, tu nube, un pendrive). Sin la contraseña nadie puede leerlo, ni el programador.</li>
+<li><strong>Exportar a CSV o Excel.</strong> El archivo se crea en tu aparato y va donde tú elijas. Ese archivo <strong>no está cifrado</strong>: guárdalo con cuidado.</li>
+<li><strong>Registro de errores y modo seguimiento.</strong> Solo guardan datos técnicos y números (versión, sistema, tipo de fallo, tiempos, cuántas veces se guarda bien), <strong>nunca importes, símbolos, notas, nombres, claves ni datos personales</strong>. Se quedan en tu aparato y <strong>solo se envían si pulsas «Enviar al programador»</strong>: se abre tu programa de correo con el texto y tú decides si lo mandas. El registro tiene un tamaño máximo y solo guarda la vez actual y la anterior. El modo seguimiento viene apagado, lo enciendes tú y se apaga solo a los 7 días.</li>
+<li><strong>Enviar opinión y «Escribir al programador».</strong> Se abre tu programa de correo; el programador recibirá tu mensaje y tu dirección de correo solo si tú lo envías. Se usan solo para contestarte.</li>
+<li><strong>Diagnóstico de la sincronización.</strong> Si lo envías, lleva la versión, el sistema y el resultado de la comprobación (incluidas las direcciones de tu wifi), nunca tus carteras ni operaciones. También se envía con tu correo y solo si tú lo mandas.</li>
+<li><strong>Precios por internet (solo si los activas).</strong> La primera vez que harían falta, Atalaya pregunta; con «Ahora no» no sale nada hasta que los actives en Más → Conexiones. Con «Activar», para enseñarte el precio de tus valores, Atalaya pide las cotizaciones <strong>sola, cada pocos minutos mientras la usas</strong>, directamente a estos servicios: <strong>Kraken, Bitstamp y Bit2Me</strong> (criptomonedas, sin clave); <strong>Binance</strong> (apagado de serie); <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo y Finnhub</strong> (acciones, ETF, fondos e índices, con la clave que hayas puesto tú en Más → Conexiones); y <strong>OpenFIGI</strong>, para buscar un valor por su ISIN. En cada petición va <strong>el código del valor</strong> (por ejemplo, el de una acción o un ISIN), <strong>lo que escribas en el buscador de valores</strong> y, si ese servicio la usa, <strong>tu clave</strong>; <strong>nunca cantidades, importes, operaciones, notas ni tu nombre</strong>. Cada servicio ve la dirección de internet (IP) de tu conexión y, si usas tu clave, <strong>puede unir tu lista de valores con tu cuenta en ese servicio</strong>, con sus propias condiciones. Todo va cifrado (HTTPS, sin seguir redirecciones) y no pasa por ningún servidor de Atalaya. Las claves se guardan en el llavero seguro del sistema (en un ordenador sin llavero, solo si lo eliges, en un archivo de Atalaya cifrado con la llave de tus datos) y las cotizaciones descargadas en un archivo cifrado aparte; <strong>ni las claves ni las cotizaciones van en las copias ni en la sincronización</strong>. Puedes apagarlo todo con el interruptor de Más → Conexiones, quitar cualquier clave y borrar las cotizaciones guardadas («Borrar todos mis datos» también las borra); entonces apuntas tú los precios.</li>
+</ol>
+<h2>5. Importar archivos del banco o del bróker</h2>
+<p>El archivo CSV o Excel que eliges <strong>se lee solo en tu aparato</strong>. No se envía a ningún sitio ni se guarda una copia del archivo: solo se guardan, cifradas, las operaciones que tú apruebas en la vista previa.</p>
+<h2>6. Micrófono (dictado de notas, opcional)</h2>
+<p>Solo se usa si tocas el micrófono en un campo de notas. <strong>Atalaya no graba ni guarda tu voz.</strong> La convierte en texto el <strong>reconocimiento de voz de tu aparato</strong>: según el aparato, puede hacerlo dentro de él o en internet, en los servidores de quien da ese servicio (por ejemplo, Google), con sus propias condiciones. El texto dictado se queda en tu nota, cifrado.</p>
+<h2>7. Huella (bloqueo, opcional)</h2>
+<p>La huella la comprueba el sistema del aparato. <strong>Atalaya no ve ni guarda tu huella.</strong></p>
+<h2>8. Permisos de Android</h2>
+<ul>
+<li><strong>Red (INTERNET):</strong> para sincronizar con tus aparatos dentro de tu wifi y para pedir las cotizaciones a los servicios de datos de mercado (apartado 4, punto 7). Atalaya no tiene servidor propio.</li>
+<li><strong>Micrófono (RECORD_AUDIO):</strong> solo para dictar notas, y solo cuando tocas el micrófono.</li>
+<li><strong>Huella (USE_BIOMETRIC):</strong> solo si enciendes el bloqueo con la huella.</li>
+<li><strong>Avisos de la wifi (CHANGE_WIFI_MULTICAST_STATE):</strong> solo mientras la sincronización está esperando, para que el móvil reciba la llamada de tus otros aparatos en la misma wifi. No da acceso a ningún dato.</li>
+</ul>
+<p>Atalaya no pide acceso a tus contactos, ubicación, fotos ni archivos: para elegir un archivo o una carpeta usa el selector del propio sistema.</p>
+<h2>9. Tus derechos (RGPD)</h2>
+<p>Como todo está en tu aparato, <strong>tú controlas tus datos</strong>:</p>
+<ul>
+<li>Puedes <strong>ver, cambiar y exportar</strong> todo (CSV, Excel o copia con contraseña).</li>
+<li>Puedes <strong>borrarlo todo</strong> en Ajustes → Datos y copias → «Borrar todos mis datos» (y, si quieres, también las copias automáticas). Desinstalar la app en Android también borra sus datos del móvil.</li>
+<li>El programador <strong>no tiene copia de tus datos</strong>, así que no puede verlos ni borrarlos por ti. Si le escribiste un correo, puedes pedirle que lo borre en <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a>.</li>
+<li>Puedes reclamar ante la autoridad de protección de datos de tu país (en España, la Agencia Española de Protección de Datos).</li>
+</ul>
+<h2>10. Menores</h2>
+<p>Atalaya no está pensada para menores de 18 años. No pide la edad ni ningún dato personal; lo único que sale del aparato, si se activan los precios, son los códigos de los valores (y lo que se busca), como para cualquier persona.</p>
+<h2>11. Aviso</h2>
+<p>Atalaya no presta asesoramiento en materia de inversión, no es una entidad financiera, no guarda tu dinero, no se conecta a tu banco ni a tu bróker y no hace operaciones. Las cotizaciones vienen de servicios externos y pueden llegar con retraso o con errores; los indicadores de los gráficos solo describen el pasado y no son señales de compra o venta.</p>
+<h2>12. Cambios</h2>
+<p>Si esta política cambia, se publicará aquí con la nueva fecha y se contará en «Novedades» dentro de la app.</p>
+</div><hr><div lang="en">
+<h1 id="en">Atalaya privacy policy</h1>
+<p>Last updated: 13 December 2026 · Applies to Atalaya 0.2.0 for Android, Linux and Windows.</p>
+<p>Atalaya is an app for recording and calculating your investments in stocks, funds, ETFs and crypto. It is built so that <strong>your data stays with you</strong>. This policy explains, in plain words, what is stored, where, and when anything leaves your device.</p>
+<h2>1. Who is responsible</h2>
+<ul>
+<li>Controller: jon-niu, developer of Atalaya.</li>
+<li>Contact: <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Summary</h2>
+<ul>
+<li><strong>No account, no ads and no analytics or tracking tools.</strong> Atalaya does not sell your data or use it for advertising; only the codes of your assets (and what you search for) go to the price services, if you turn them on (section 4, item 7).</li>
+<li><strong>Everything is stored only on your device, encrypted.</strong> There is no Atalaya server.</li>
+<li><strong>Nothing leaves your device unless you decided it:</strong> opening your email, sharing a file or a backup, or syncing with your own devices inside your Wi-Fi. Once you link two devices, they sync on their own (without asking each time) when they are on the same Wi-Fi. The only exception is <strong>internet prices</strong> (section 4, item 7): only after you tap “Turn on” in the first-time notice; then they are requested automatically, with only the asset code and what you search for (never your quantities or your transactions), and a switch turns them off.</li>
+</ul>
+<h2>3. What Atalaya stores and where</h2>
+<table><thead><tr><th>Data</th><th>Where</th><th>How it is protected</th></tr></thead><tbody>
+<tr><td>Portfolios, holdings, transactions, fees, notes and prices you enter</td><td>Only on your device</td><td>Encrypted with AES-256 (AES-GCM). The key is kept in the system's secure keystore (Android Keystore; on Linux, the session keyring). If a computer has no keyring, the key is kept in a file only your user can read, and the app tells you so.</td></tr>
+<tr><td>Profile (your or your company's name and logo)</td><td>Only on your device</td><td>Encrypted with the rest. The logo is stored small and without photo metadata (location, camera).</td></tr>
+<tr><td>Automatic backups</td><td>Only on your device</td><td>Encrypted with the same key. The last 5 are kept, plus, separately, those made before restoring, deleting or importing.</td></tr>
+<tr><td>Settings (language, theme, text size, help)</td><td>Only on your device</td><td>System preferences; they contain no investment data.</td></tr>
+<tr><td>Lock PIN (if you turn the lock on)</td><td>Only on your device</td><td>Never in plain text: only a salted PBKDF2 hash.</td></tr>
+</tbody></table>
+<p>On Android, Atalaya <strong>excludes its data from Google cloud backup and device-to-device transfer</strong>, because the key cannot leave the phone. To move to a new phone, use the <strong>password-protected backup</strong>.</p>
+<h2>4. When something leaves your device</h2>
+<ol>
+<li><strong>Syncing your devices.</strong> If you link your phone and computer (with a 6-digit code), your data travels <strong>directly from one device to the other, inside your Wi-Fi</strong>, end-to-end encrypted. <strong>It does not go through the internet or any server</strong>, and no account is needed. That is why Atalaya asks for the network permission on Android.</li>
+</ol>
+<p>   <strong>What is visible on your network:</strong> once linked, the devices sync on their own when they are on the same Wi-Fi. While the Sync screen is open, the device name (phone model or computer name) is announced on your local network so the other device can find it. On a computer, Atalaya listens on a local-network port only while devices are linked or the Sync screen is open, and it only accepts private-network addresses. “Delete all my data” also forgets linked devices.</p>
+<ol>
+<li><strong>Password-protected backup.</strong> If you save or share it, it is an <code>.atalaya</code> file encrypted with the password you choose. You decide where it goes. Without the password nobody can read it, not even the developer.</li>
+<li><strong>Export to CSV or Excel.</strong> The file is created on your device and goes where you choose. That file <strong>is not encrypted</strong>: keep it safe.</li>
+<li><strong>Error log and tracking mode.</strong> They only keep technical data and numbers (version, system, kind of failure, timings, how often saving works), <strong>never amounts, symbols, notes, names, keys or personal data</strong>. They stay on your device and <strong>are only sent if you tap "Send to the developer"</strong>: your email app opens with the text and you decide whether to send it. The log has a maximum size and only keeps the current and the previous session. Tracking mode is off by default, you turn it on, and it turns itself off after 7 days.</li>
+<li><strong>Send feedback and "Write to the developer".</strong> Your email app opens; the developer receives your message and email address only if you send it. They are used only to reply to you.</li>
+<li><strong>Sync diagnostics.</strong> If you send it, it contains the version, the system and the check result (including your Wi-Fi addresses), never your portfolios or transactions. It is also sent through your email and only if you send it.</li>
+<li><strong>Internet prices (only if you turn them on).</strong> The first time they would be needed, Atalaya asks; with “Not now” nothing leaves until you turn them on in More → Connections. With “Turn on”, to show the price of your holdings, Atalaya requests quotes <strong>by itself, every few minutes while you use it</strong>, directly from these services: <strong>Kraken, Bitstamp and Bit2Me</strong> (crypto, no key); <strong>Binance</strong> (off by default); <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo and Finnhub</strong> (stocks, ETFs, funds and indexes, with the key you entered in More → Connections); and <strong>OpenFIGI</strong>, to look up an asset by its ISIN. Each request carries <strong>the asset code</strong> (for example a stock symbol or an ISIN), <strong>what you type in the asset search box</strong> and, if that service uses one, <strong>your key</strong>; <strong>never quantities, amounts, transactions, notes or your name</strong>. Each service sees the internet (IP) address of your connection and, if you use your key, <strong>can link your list of assets to your account with that service</strong>, under its own terms. Everything is encrypted (HTTPS, without following redirects) and goes through no Atalaya server. Keys are stored in the system's secure keychain (on a computer without a keyring, only if you choose so, in an Atalaya file encrypted with your data key) and downloaded quotes in a separate encrypted file; <strong>neither keys nor quotes are included in backups or sync</strong>. You can turn it all off with the switch in More → Connections, remove any key and delete the saved quotes (“Delete all my data” deletes them too); then you enter prices yourself.</li>
+</ol>
+<h2>5. Importing bank or broker files</h2>
+<p>The CSV or Excel file you choose <strong>is read only on your device</strong>. It is not sent anywhere and no copy of the file is kept: only the transactions you approve in the preview are stored, encrypted.</p>
+<h2>6. Microphone (note dictation, optional)</h2>
+<p>Only used if you tap the microphone in a notes field. <strong>Atalaya does not record or store your voice.</strong> Your <strong>device's speech recognition</strong> turns it into text: depending on the device, this may happen on the device or online, on the servers of the provider of that service (for example, Google), under its own terms. The dictated text stays in your note, encrypted.</p>
+<h2>7. Fingerprint (lock, optional)</h2>
+<p>The fingerprint is checked by the device's system. <strong>Atalaya never sees or stores your fingerprint.</strong></p>
+<h2>8. Android permissions</h2>
+<ul>
+<li><strong>Network (INTERNET):</strong> to sync with your devices inside your Wi-Fi and to request quotes from market data services (section 4, item 7). Atalaya has no server of its own.</li>
+<li><strong>Microphone (RECORD_AUDIO):</strong> only to dictate notes, and only when you tap the microphone.</li>
+<li><strong>Fingerprint (USE_BIOMETRIC):</strong> only if you turn on the fingerprint lock.</li>
+<li><strong>Wi-Fi announcements (CHANGE_WIFI_MULTICAST_STATE):</strong> only while sync is waiting, so the phone receives the call from your other devices on the same Wi-Fi. It gives access to no data.</li>
+</ul>
+<p>Atalaya does not ask for your contacts, location, photos or files: to choose a file or folder it uses the system's own picker.</p>
+<h2>9. Your rights (GDPR)</h2>
+<p>Since everything is on your device, <strong>you control your data</strong>:</p>
+<ul>
+<li>You can <strong>view, edit and export</strong> everything (CSV, Excel or password-protected backup).</li>
+<li>You can <strong>delete everything</strong> in Settings → Data and backups → "Delete all my data" (and, if you wish, the automatic backups too). Uninstalling the app on Android also deletes its data from the phone.</li>
+<li>The developer <strong>has no copy of your data</strong>, so cannot see or delete it for you. If you emailed the developer, you can ask for that email to be deleted at <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a>.</li>
+<li>You can complain to your country's data protection authority.</li>
+</ul>
+<h2>10. Minors</h2>
+<p>Atalaya is not intended for people under 18. It does not ask for age or any personal data; the only thing that leaves the device, if prices are turned on, is the asset codes (and what is searched for), as for anyone.</p>
+<h2>11. Notice</h2>
+<p>Atalaya does not provide investment advice, is not a financial institution, does not hold your money, does not connect to your bank or broker and does not place trades. Quotes come from external services and may be delayed or wrong; chart indicators only describe the past and are not buy or sell signals.</p>
+<h2>12. Changes</h2>
+<p>If this policy changes, it will be published here with the new date and mentioned in "What's new" inside the app.</p>
+</div><hr><div lang="fr">
+<h1 id="fr">Politique de confidentialité d’Atalaya</h1>
+<p>Dernière mise à jour : 13 décembre 2026 · S’applique à Atalaya 0.2.0 pour Android, Linux et Windows.</p>
+<p>Atalaya est une app pour noter et calculer vos investissements en actions, fonds, ETF et cryptomonnaies. Elle est conçue pour que <strong>vos données restent chez vous</strong>. Cette politique explique, en mots simples, ce qui est enregistré, où, et quand quelque chose quitte votre appareil.</p>
+<h2>1. Qui est le responsable</h2>
+<ul>
+<li>Responsable : jon-niu, développeur d’Atalaya.</li>
+<li>Contact : <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Résumé</h2>
+<ul>
+<li><strong>Sans compte, sans publicité et sans outils d’analyse ou de suivi.</strong> Atalaya ne vend pas vos données et ne les utilise pas pour la publicité ; seuls les codes de vos valeurs (et ce que vous cherchez) partent vers les services de cours, si vous les activez (section 4, point 7).</li>
+<li><strong>Tout est enregistré uniquement sur votre appareil, chiffré.</strong> Il n’y a aucun serveur d’Atalaya.</li>
+<li><strong>Rien ne sort sans que vous l’ayez décidé :</strong> ouvrir le courriel, partager un fichier ou une sauvegarde, ou synchroniser avec vos propres appareils dans votre wifi. Une fois que vous avez associé deux appareils, ils se synchronisent tout seuls (sans demander à chaque fois) quand ils sont sur le même wifi. La seule exception, ce sont les <strong>cours par internet</strong> (section 4, point 7) : uniquement après que vous avez appuyé sur « Activer » dans l’avis de la première fois ; ensuite ils partent tout seuls, uniquement avec le code de la valeur et ce que vous cherchez (jamais vos quantités ni vos opérations), et ils s’arrêtent avec un interrupteur.</li>
+</ul>
+<h2>3. Quelles données Atalaya enregistre et où</h2>
+<table><thead><tr><th>Données</th><th>Où elles sont enregistrées</th><th>Comment elles sont protégées</th></tr></thead><tbody>
+<tr><td>Portefeuilles, valeurs, opérations, dépenses, notes et cours que vous saisissez</td><td>Uniquement sur votre appareil</td><td>Chiffrés avec AES-256 (AES-GCM). La clé est dans le trousseau sécurisé du système (Android Keystore ; sous Linux, le trousseau de la session). Si un ordinateur n’a pas de trousseau, la clé est enregistrée dans un fichier que seul votre utilisateur peut lire, et l’app vous le signale.</td></tr>
+<tr><td>Profil (votre nom ou celui de votre entreprise, et votre logo)</td><td>Uniquement sur votre appareil</td><td>Chiffré avec le reste. Le logo est enregistré en petit et sans les données de la photo (lieu, appareil photo).</td></tr>
+<tr><td>Sauvegardes automatiques</td><td>Uniquement sur votre appareil</td><td>Chiffrées avec la même clé. Les 5 dernières sont conservées, et à part celles faites avant de restaurer, d’effacer ou d’importer.</td></tr>
+<tr><td>Réglages (langue, thème, taille de police, aide)</td><td>Uniquement sur votre appareil</td><td>Préférences du système ; elles ne contiennent pas de données sur vos investissements.</td></tr>
+<tr><td>Code PIN de verrouillage (si vous l’activez)</td><td>Uniquement sur votre appareil</td><td>Jamais en clair : seulement un condensé PBKDF2 avec sel.</td></tr>
+</tbody></table>
+<p>Sur Android, Atalaya <strong>exclut ses données de la sauvegarde dans le cloud de Google et du transfert entre appareils</strong>, parce que la clé ne peut pas quitter le téléphone. C’est pourquoi, pour changer de téléphone, utilisez la <strong>sauvegarde avec mot de passe</strong>.</p>
+<h2>4. Quand quelque chose sort de votre appareil</h2>
+<ol>
+<li><strong>Synchroniser avec vos appareils.</strong> Si vous associez votre téléphone et votre ordinateur (avec un code à 6 chiffres), vos données voyagent <strong>directement d’un appareil à l’autre, dans votre wifi</strong>, chiffrées de bout en bout. <strong>Elles ne passent ni par internet ni par aucun serveur</strong>, et aucun compte n’est nécessaire. C’est pourquoi Atalaya demande sur Android l’autorisation réseau.</li>
+</ol>
+<p>   <strong>Ce qui se voit sur votre réseau :</strong> après l’association, les appareils se synchronisent tout seuls quand ils sont sur le même wifi. Tant que l’écran Synchroniser est ouvert, le nom de l’appareil (le modèle du téléphone ou le nom de l’ordinateur) est annoncé sur votre réseau local pour que l’autre le trouve. Sur l’ordinateur, Atalaya écoute sur un port du réseau local uniquement tant qu’il y a des appareils associés ou que l’écran Synchroniser est ouvert, et n’accepte que des adresses de réseaux privés. « Effacer toutes mes données » oublie aussi les appareils associés.</p>
+<ol>
+<li><strong>Sauvegarde avec mot de passe.</strong> Si vous l’enregistrez ou la partagez, c’est un fichier <code>.atalaya</code> chiffré avec le mot de passe que vous choisissez. Vous décidez où il va (un dossier, votre courriel, votre cloud, une clé USB). Sans le mot de passe, personne ne peut le lire, pas même le développeur.</li>
+<li><strong>Exporter en CSV ou Excel.</strong> Le fichier est créé sur votre appareil et va où vous le choisissez. Ce fichier <strong>n’est pas chiffré</strong> : gardez-le avec soin.</li>
+<li><strong>Journal des erreurs et mode suivi.</strong> Ils n’enregistrent que des données techniques et des chiffres (version, système, type de panne, durées, combien de fois l’enregistrement réussit), <strong>jamais de montants, symboles, notes, noms, clés ni données personnelles</strong>. Ils restent sur votre appareil et <strong>ne sont envoyés que si vous appuyez sur « Envoyer au développeur »</strong> : votre programme de courriel s’ouvre avec le texte et vous décidez de l’envoyer ou non. Le journal a une taille maximale et ne garde que la fois en cours et la précédente. Le mode suivi est désactivé au départ, c’est vous qui l’activez et il s’arrête tout seul au bout de 7 jours.</li>
+<li><strong>Envoyer un avis et « Écrire au développeur ».</strong> Votre programme de courriel s’ouvre ; le développeur recevra votre message et votre adresse de courriel uniquement si vous l’envoyez. Ils servent seulement à vous répondre.</li>
+<li><strong>Diagnostic de la synchronisation.</strong> Si vous l’envoyez, il contient la version, le système et le résultat de la vérification (y compris les adresses de votre wifi), jamais vos portefeuilles ni vos opérations. Il est aussi envoyé avec votre courriel et seulement si vous l’envoyez.</li>
+<li><strong>Cours par internet (seulement si vous les activez).</strong> La première fois qu’ils seraient nécessaires, Atalaya demande ; avec « Pas maintenant », rien ne sort tant que vous ne les activez pas dans Plus → Connexions. Avec « Activer », pour vous montrer le prix de vos valeurs, Atalaya demande les cotations <strong>toute seule, toutes les quelques minutes pendant que vous l’utilisez</strong>, directement à ces services : <strong>Kraken, Bitstamp et Bit2Me</strong> (cryptomonnaies, sans clé) ; <strong>Binance</strong> (désactivé par défaut) ; <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo et Finnhub</strong> (actions, ETF, fonds et indices, avec la clé que vous avez saisie dans Plus → Connexions) ; et <strong>OpenFIGI</strong>, pour chercher une valeur par son ISIN. Dans chaque requête partent <strong>le code de la valeur</strong> (par exemple, celui d’une action ou un ISIN), <strong>ce que vous écrivez dans la recherche de valeurs</strong> et, si ce service l’utilise, <strong>votre clé</strong> ; <strong>jamais de quantités, de montants, d’opérations, de notes ni votre nom</strong>. Chaque service voit l’adresse internet (IP) de votre connexion et, si vous utilisez votre clé, <strong>il peut relier votre liste de valeurs à votre compte chez ce service</strong>, avec ses propres conditions. Tout est chiffré (HTTPS, sans suivre les redirections) et ne passe par aucun serveur d’Atalaya. Les clés sont enregistrées dans le trousseau sécurisé du système (sur un ordinateur sans trousseau, seulement si vous le choisissez, dans un fichier d’Atalaya chiffré avec la clé de vos données) et les cotations téléchargées dans un fichier chiffré à part ; <strong>ni les clés ni les cotations ne vont dans les sauvegardes ni dans la synchronisation</strong>. Vous pouvez tout désactiver avec l’interrupteur de Plus → Connexions, retirer n’importe quelle clé et effacer les cotations enregistrées (« Effacer toutes mes données » les efface aussi) ; vous saisissez alors les prix vous-même.</li>
+</ol>
+<h2>5. Importer des fichiers de la banque ou du courtier</h2>
+<p>Le fichier CSV ou Excel que vous choisissez <strong>est lu uniquement sur votre appareil</strong>. Il n’est envoyé nulle part et aucune copie du fichier n’est conservée : seules les opérations que vous approuvez dans l’aperçu sont enregistrées, chiffrées.</p>
+<h2>6. Microphone (dictée de notes, facultatif)</h2>
+<p>Il n’est utilisé que si vous touchez le microphone dans un champ de notes. <strong>Atalaya n’enregistre pas et ne conserve pas votre voix.</strong> C’est la <strong>reconnaissance vocale de votre appareil</strong> qui la convertit en texte : selon l’appareil, elle peut le faire à l’intérieur de celui-ci ou sur internet, sur les serveurs de celui qui fournit ce service (par exemple, Google), avec ses propres conditions. Le texte dicté reste dans votre note, chiffré.</p>
+<h2>7. Empreinte digitale (verrouillage, facultatif)</h2>
+<p>L’empreinte est vérifiée par le système de l’appareil. <strong>Atalaya ne voit ni ne conserve votre empreinte.</strong></p>
+<h2>8. Autorisations d’Android</h2>
+<ul>
+<li><strong>Réseau (INTERNET) :</strong> pour synchroniser avec vos appareils dans votre wifi et pour demander les cotations aux services de données de marché (section 4, point 7). Atalaya n’a pas de serveur propre.</li>
+<li><strong>Microphone (RECORD_AUDIO) :</strong> uniquement pour dicter des notes, et uniquement quand vous touchez le microphone.</li>
+<li><strong>Empreinte (USE_BIOMETRIC) :</strong> uniquement si vous activez le verrouillage par empreinte.</li>
+<li><strong>Avis du wifi (CHANGE_WIFI_MULTICAST_STATE) :</strong> uniquement pendant que la synchronisation attend, pour que le téléphone reçoive l’appel de vos autres appareils sur le même wifi. Elle ne donne accès à aucune donnée.</li>
+</ul>
+<p>Atalaya ne demande pas l’accès à vos contacts, à votre position, à vos photos ni à vos fichiers : pour choisir un fichier ou un dossier, elle utilise le sélecteur du système lui-même.</p>
+<h2>9. Vos droits (RGPD)</h2>
+<p>Comme tout est sur votre appareil, <strong>vous contrôlez vos données</strong> :</p>
+<ul>
+<li>Vous pouvez <strong>voir, modifier et exporter</strong> tout (CSV, Excel ou sauvegarde avec mot de passe).</li>
+<li>Vous pouvez <strong>tout effacer</strong> dans Réglages → Données et sauvegardes → « Effacer toutes mes données » (et, si vous le souhaitez, aussi les sauvegardes automatiques). Désinstaller l’app sur Android efface aussi ses données du téléphone.</li>
+<li>Le développeur <strong>n’a pas de copie de vos données</strong>, il ne peut donc ni les voir ni les effacer à votre place. Si vous lui avez écrit un courriel, vous pouvez lui demander de l’effacer à <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a>.</li>
+<li>Vous pouvez déposer une réclamation auprès de l’autorité de protection des données de votre pays (en France, la CNIL ; en Espagne, l’Agencia Española de Protección de Datos).</li>
+</ul>
+<h2>10. Mineurs</h2>
+<p>Atalaya n’est pas conçue pour les moins de 18 ans. Elle ne demande ni l’âge ni aucune donnée personnelle ; la seule chose qui sort de l’appareil, si les cours sont activés, ce sont les codes des valeurs (et ce que l’on cherche), comme pour n’importe quelle personne.</p>
+<h2>11. Avertissement</h2>
+<p>Atalaya ne fournit aucun conseil en investissement, n’est pas un établissement financier, ne conserve pas votre argent, ne se connecte ni à votre banque ni à votre courtier et n’effectue aucune opération. Les cotations viennent de services externes et peuvent arriver en retard ou avec des erreurs ; les indicateurs des graphiques décrivent seulement le passé et ne sont pas des signaux d’achat ou de vente.</p>
+<h2>12. Modifications</h2>
+<p>Si cette politique change, elle sera publiée ici avec la nouvelle date et annoncée dans « Nouveautés » à l’intérieur de l’app.</p>
+</div><hr><div lang="ca">
+<h1 id="ca">Política de privadesa d’Atalaya</h1>
+<p>Última actualització: 13 de desembre de 2026 · S’aplica a Atalaya 0.2.0 per a Android, Linux i Windows.</p>
+<p>Atalaya és una app per apuntar i calcular les teves inversions en accions, fons, ETF i criptomonedes. Està feta perquè <strong>les teves dades es quedin amb tu</strong>. Aquesta política explica, en paraules senzilles, què es guarda, on i quan surt alguna cosa del teu aparell.</p>
+<h2>1. Qui és el responsable</h2>
+<ul>
+<li>Responsable: jon-niu, programador d’Atalaya.</li>
+<li>Contacte: <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Resum</h2>
+<ul>
+<li><strong>Sense compte, sense publicitat i sense eines d’anàlisi o de rastreig.</strong> Atalaya no ven les teves dades ni les fa servir per a publicitat; només surten els codis dels teus valors (i el que cerques) cap als serveis de preus, si els actives (apartat 4, punt 7).</li>
+<li><strong>Tot es guarda només al teu aparell, xifrat.</strong> No hi ha cap servidor d’Atalaya.</li>
+<li><strong>Res no surt sense que ho hagis decidit tu:</strong> obrir el correu, compartir un fitxer o una còpia, o sincronitzar amb els teus propis aparells dins del teu wifi. Quan has vinculat dos aparells, se sincronitzen sols (sense preguntar cada vegada) quan són al mateix wifi. L’única excepció són els <strong>preus per internet</strong> (apartat 4, punt 7): només després que premis «Activar» a l’avís de la primera vegada; llavors surten sols, només amb el codi del valor i el que cerques (mai les teves quantitats ni les teves operacions), i s’aturen amb un interruptor.</li>
+</ul>
+<h2>3. Quines dades guarda Atalaya i on</h2>
+<table><thead><tr><th>Dades</th><th>On es guarden</th><th>Com es protegeixen</th></tr></thead><tbody>
+<tr><td>Carteres, valors, operacions, despeses, notes i preus que apuntes</td><td>Només al teu aparell</td><td>Xifrats amb AES-256 (AES-GCM). La clau és al clauer segur del sistema (Android Keystore; a Linux, el clauer de la sessió). Si un ordinador no té clauer, la clau es guarda en un fitxer que només el teu usuari pot llegir, i l’app t’ho avisa.</td></tr>
+<tr><td>Perfil (el teu nom o el de la teva empresa, i el teu logo)</td><td>Només al teu aparell</td><td>Xifrat juntament amb la resta. El logo es guarda petit i sense les dades de la foto (ubicació, càmera).</td></tr>
+<tr><td>Còpies automàtiques</td><td>Només al teu aparell</td><td>Xifrades amb la mateixa clau. Es guarden les 5 últimes, i a part les fetes abans de restaurar, esborrar o importar.</td></tr>
+<tr><td>Ajustos (idioma, tema, mida de lletra, ajuda)</td><td>Només al teu aparell</td><td>Preferències del sistema; no contenen dades de les teves inversions.</td></tr>
+<tr><td>PIN del bloqueig (si l’actives)</td><td>Només al teu aparell</td><td>Mai en clar: només un resum PBKDF2 amb sal.</td></tr>
+</tbody></table>
+<p>A Android, Atalaya <strong>exclou les seves dades de la còpia al núvol de Google i de la transferència entre aparells</strong>, perquè la clau no pot sortir del mòbil. Per això, per canviar de mòbil, fes servir la <strong>còpia amb contrasenya</strong>.</p>
+<h2>4. Quan surt alguna cosa del teu aparell</h2>
+<ol>
+<li><strong>Sincronitzar amb els teus aparells.</strong> Si vincules el mòbil i l’ordinador (amb un codi de 6 xifres), les teves dades viatgen <strong>directament d’un aparell a l’altre, dins del teu wifi</strong>, xifrades d’extrem a extrem. <strong>No passen per internet ni per cap servidor</strong>, i no cal compte. Per això Atalaya demana a Android el permís de xarxa.</li>
+</ol>
+<p>   <strong>Què es veu a la teva xarxa:</strong> després de vincular, els aparells se sincronitzen sols quan són al mateix wifi. Mentre la pantalla Sincronitzar és oberta, el nom de l’aparell (el model del mòbil o el nom de l’ordinador) s’anuncia a la teva xarxa local perquè l’altre el trobi. A l’ordinador, Atalaya escolta en un port de la xarxa local només mentre hi ha aparells vinculats o la pantalla Sincronitzar és oberta, i només accepta adreces de xarxes privades. «Esborrar totes les meves dades» també oblida els aparells vinculats.</p>
+<ol>
+<li><strong>Còpia amb contrasenya.</strong> Si la deses o la comparteixes, és un fitxer <code>.atalaya</code> xifrat amb la contrasenya que tries. Tu decideixes on va (una carpeta, el teu correu, el teu núvol, un pendrive). Sense la contrasenya ningú no el pot llegir, ni el programador.</li>
+<li><strong>Exportar a CSV o Excel.</strong> El fitxer es crea al teu aparell i va allà on tu triïs. Aquest fitxer <strong>no està xifrat</strong>: desa’l amb cura.</li>
+<li><strong>Registre d’errors i mode seguiment.</strong> Només guarden dades tècniques i números (versió, sistema, tipus de fallada, temps, quantes vegades es desa bé), <strong>mai imports, símbols, notes, noms, claus ni dades personals</strong>. Es queden al teu aparell i <strong>només s’envien si prems «Enviar al programador»</strong>: s’obre el teu programa de correu amb el text i tu decideixes si l’envies. El registre té una mida màxima i només guarda la vegada actual i l’anterior. El mode seguiment ve apagat, l’actives tu i s’apaga sol als 7 dies.</li>
+<li><strong>Enviar opinió i «Escriure al programador».</strong> S’obre el teu programa de correu; el programador rebrà el teu missatge i la teva adreça de correu només si tu l’envies. Només es fan servir per respondre’t.</li>
+<li><strong>Diagnòstic de la sincronització.</strong> Si l’envies, porta la versió, el sistema i el resultat de la comprovació (incloses les adreces del teu wifi), mai les teves carteres ni operacions. També s’envia amb el teu correu i només si tu l’envies.</li>
+<li><strong>Preus per internet (només si els actives).</strong> La primera vegada que farien falta, Atalaya pregunta; amb «Ara no» no surt res fins que els actives a Més → Connexions. Amb «Activar», per ensenyar-te el preu dels teus valors, Atalaya demana les cotitzacions <strong>sola, cada pocs minuts mentre la fas servir</strong>, directament a aquests serveis: <strong>Kraken, Bitstamp i Bit2Me</strong> (criptomonedes, sense clau); <strong>Binance</strong> (apagat de sèrie); <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo i Finnhub</strong> (accions, ETF, fons i índexs, amb la clau que hagis posat tu a Més → Connexions); i <strong>OpenFIGI</strong>, per cercar un valor pel seu ISIN. En cada petició van <strong>el codi del valor</strong> (per exemple, el d’una acció o un ISIN), <strong>el que escriguis al cercador de valors</strong> i, si aquest servei l’utilitza, <strong>la teva clau</strong>; <strong>mai quantitats, imports, operacions, notes ni el teu nom</strong>. Cada servei veu l’adreça d’internet (IP) de la teva connexió i, si fas servir la teva clau, <strong>pot unir la teva llista de valors amb el teu compte en aquest servei</strong>, amb les seves pròpies condicions. Tot va xifrat (HTTPS, sense seguir redireccions) i no passa per cap servidor d’Atalaya. Les claus es guarden al clauer segur del sistema (en un ordinador sense clauer, només si ho tries, en un fitxer d’Atalaya xifrat amb la clau de les teves dades) i les cotitzacions descarregades en un fitxer xifrat a part; <strong>ni les claus ni les cotitzacions van a les còpies ni a la sincronització</strong>. Pots apagar-ho tot amb l’interruptor de Més → Connexions, treure qualsevol clau i esborrar les cotitzacions desades («Esborrar totes les meves dades» també les esborra); llavors apuntes tu els preus.</li>
+</ol>
+<h2>5. Importar fitxers del banc o del bròquer</h2>
+<p>El fitxer CSV o Excel que tries <strong>es llegeix només al teu aparell</strong>. No s’envia enlloc ni es desa cap còpia del fitxer: només es desen, xifrades, les operacions que tu aproves a la vista prèvia.</p>
+<h2>6. Micròfon (dictat de notes, opcional)</h2>
+<p>Només es fa servir si toques el micròfon en un camp de notes. <strong>Atalaya no grava ni desa la teva veu.</strong> La converteix en text el <strong>reconeixement de veu del teu aparell</strong>: segons l’aparell, pot fer-ho dins seu o per internet, als servidors de qui dona aquest servei (per exemple, Google), amb les seves pròpies condicions. El text dictat es queda a la teva nota, xifrat.</p>
+<h2>7. Empremta (bloqueig, opcional)</h2>
+<p>L’empremta la comprova el sistema de l’aparell. <strong>Atalaya no veu ni desa la teva empremta.</strong></p>
+<h2>8. Permisos d’Android</h2>
+<ul>
+<li><strong>Xarxa (INTERNET):</strong> per sincronitzar amb els teus aparells dins del teu wifi i per demanar les cotitzacions als serveis de dades de mercat (apartat 4, punt 7). Atalaya no té servidor propi.</li>
+<li><strong>Micròfon (RECORD_AUDIO):</strong> només per dictar notes, i només quan toques el micròfon.</li>
+<li><strong>Empremta (USE_BIOMETRIC):</strong> només si actives el bloqueig amb l’empremta.</li>
+<li><strong>Avisos del wifi (CHANGE_WIFI_MULTICAST_STATE):</strong> només mentre la sincronització està esperant, perquè el mòbil rebi la crida dels teus altres aparells al mateix wifi. No dona accés a cap dada.</li>
+</ul>
+<p>Atalaya no demana accés als teus contactes, ubicació, fotos ni fitxers: per triar un fitxer o una carpeta fa servir el selector del propi sistema.</p>
+<h2>9. Els teus drets (RGPD)</h2>
+<p>Com que tot és al teu aparell, <strong>tu controles les teves dades</strong>:</p>
+<ul>
+<li>Pots <strong>veure, canviar i exportar</strong> tot (CSV, Excel o còpia amb contrasenya).</li>
+<li>Pots <strong>esborrar-ho tot</strong> a Ajustos → Dades i còpies → «Esborrar totes les meves dades» (i, si vols, també les còpies automàtiques). Desinstal·lar l’app a Android també n’esborra les dades del mòbil.</li>
+<li>El programador <strong>no té còpia de les teves dades</strong>, així que no pot veure-les ni esborrar-les per tu. Si li vas escriure un correu, li pots demanar que l’esborri a <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a>.</li>
+<li>Pots reclamar davant l’autoritat de protecció de dades del teu país (a Espanya, l’Agència Espanyola de Protecció de Dades; a Catalunya també l’Autoritat Catalana de Protecció de Dades).</li>
+</ul>
+<h2>10. Menors</h2>
+<p>Atalaya no està pensada per a menors de 18 anys. No demana l’edat ni cap dada personal; l’única cosa que surt de l’aparell, si s’activen els preus, són els codis dels valors (i el que es cerca), com per a qualsevol persona.</p>
+<h2>11. Avís</h2>
+<p>Atalaya no presta assessorament en matèria d’inversió, no és una entitat financera, no guarda els teus diners, no es connecta al teu banc ni al teu bròquer i no fa operacions. Les cotitzacions vénen de serveis externs i poden arribar amb retard o amb errors; els indicadors dels gràfics només descriuen el passat i no són senyals de compra o venda.</p>
+<h2>12. Canvis</h2>
+<p>Si aquesta política canvia, es publicarà aquí amb la nova data i s’explicarà a «Novetats» dins de l’app.</p>
+</div><hr><div lang="de">
+<h1 id="de">Datenschutzerklärung von Atalaya</h1>
+<p>Zuletzt aktualisiert: 13. Dezember 2026 · Gilt für Atalaya 0.2.0 für Android, Linux und Windows.</p>
+<p>Atalaya ist eine App, mit der du deine Geldanlagen in Aktien, Fonds, ETFs und Kryptowährungen notieren und berechnen kannst. Sie ist so gemacht, dass <strong>deine Daten bei dir bleiben</strong>. Diese Erklärung sagt in einfachen Worten, was gespeichert wird, wo und wann etwas dein Gerät verlässt.</p>
+<h2>1. Wer verantwortlich ist</h2>
+<ul>
+<li>Verantwortlicher: jon-niu, Entwickler von Atalaya.</li>
+<li>Kontakt: <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Zusammenfassung</h2>
+<ul>
+<li><strong>Kein Konto, keine Werbung und keine Analyse- oder Tracking-Werkzeuge.</strong> Atalaya verkauft deine Daten nicht und nutzt sie nicht für Werbung; es gehen nur die Kürzel deiner Wertpapiere (und was du suchst) an die Kursdienste, wenn du sie einschaltest (Abschnitt 4, Punkt 7).</li>
+<li><strong>Alles wird nur auf deinem Gerät gespeichert, verschlüsselt.</strong> Es gibt keinen Atalaya-Server.</li>
+<li><strong>Nichts verlässt dein Gerät, ohne dass du es entschieden hast:</strong> die E-Mail öffnen, eine Datei oder eine Sicherung teilen oder mit deinen eigenen Geräten in deinem WLAN synchronisieren. Sobald du zwei Geräte verknüpft hast, synchronisieren sie sich von selbst (ohne jedes Mal zu fragen), wenn sie im selben WLAN sind. Die einzige Ausnahme sind die <strong>Kurse über das Internet</strong> (Abschnitt 4, Punkt 7): erst nachdem du im Hinweis beim ersten Mal auf „Einschalten“ getippt hast; dann gehen sie von selbst raus, nur mit dem Kürzel des Wertpapiers und dem, was du suchst (nie deine Mengen oder deine Buchungen), und sie lassen sich mit einem Schalter ausschalten.</li>
+</ul>
+<h2>3. Welche Daten Atalaya speichert und wo</h2>
+<table><thead><tr><th>Daten</th><th>Wo sie gespeichert werden</th><th>Wie sie geschützt sind</th></tr></thead><tbody>
+<tr><td>Depots, Wertpapiere, Buchungen, Ausgaben, Notizen und Kurse, die du einträgst</td><td>Nur auf deinem Gerät</td><td>Verschlüsselt mit AES-256 (AES-GCM). Der Schlüssel liegt im sicheren Schlüsselbund des Systems (Android Keystore; unter Linux der Schlüsselbund der Sitzung). Wenn ein Computer keinen Schlüsselbund hat, wird der Schlüssel in einer Datei gespeichert, die nur dein Benutzer lesen kann, und die App weist dich darauf hin.</td></tr>
+<tr><td>Profil (dein Name oder der deiner Firma und dein Logo)</td><td>Nur auf deinem Gerät</td><td>Zusammen mit dem Rest verschlüsselt. Das Logo wird klein und ohne die Daten des Fotos (Standort, Kamera) gespeichert.</td></tr>
+<tr><td>Automatische Sicherungen</td><td>Nur auf deinem Gerät</td><td>Mit demselben Schlüssel verschlüsselt. Die letzten 5 werden aufbewahrt, dazu die, die vor dem Wiederherstellen, Löschen oder Importieren gemacht wurden.</td></tr>
+<tr><td>Einstellungen (Sprache, Design, Schriftgröße, Hilfe)</td><td>Nur auf deinem Gerät</td><td>Systemeinstellungen; sie enthalten keine Daten zu deinen Geldanlagen.</td></tr>
+<tr><td>PIN der Sperre (wenn du sie einschaltest)</td><td>Nur auf deinem Gerät</td><td>Nie im Klartext: nur eine PBKDF2-Zusammenfassung mit Salz.</td></tr>
+</tbody></table>
+<p>Unter Android <strong>schließt Atalaya seine Daten von der Google-Cloud-Sicherung und von der Übertragung zwischen Geräten aus</strong>, weil der Schlüssel das Handy nicht verlassen kann. Wenn du das Handy wechseln willst, nutze deshalb die <strong>Sicherung mit Passwort</strong>.</p>
+<h2>4. Wann etwas dein Gerät verlässt</h2>
+<ol>
+<li><strong>Mit deinen Geräten synchronisieren.</strong> Wenn du dein Handy und deinen Computer verknüpfst (mit einem 6-stelligen Code), reisen deine Daten <strong>direkt von einem Gerät zum anderen, in deinem WLAN</strong>, Ende-zu-Ende verschlüsselt. <strong>Sie gehen weder durchs Internet noch über einen Server</strong>, und du brauchst kein Konto. Deshalb bittet Atalaya unter Android um die Netzwerkberechtigung.</li>
+</ol>
+<p>   <strong>Was in deinem Netzwerk zu sehen ist:</strong> nach dem Verknüpfen synchronisieren sich die Geräte von selbst, wenn sie im selben WLAN sind. Solange der Bildschirm Synchronisieren geöffnet ist, wird der Name des Geräts (das Handymodell oder der Name des Computers) in deinem lokalen Netzwerk bekannt gegeben, damit das andere Gerät es findet. Auf dem Computer lauscht Atalaya an einem Port des lokalen Netzwerks nur, solange verknüpfte Geräte vorhanden sind oder der Bildschirm Synchronisieren geöffnet ist, und akzeptiert nur Adressen aus privaten Netzwerken. „Alle meine Daten löschen“ vergisst auch die verknüpften Geräte.</p>
+<ol>
+<li><strong>Sicherung mit Passwort.</strong> Wenn du sie speicherst oder teilst, ist sie eine <code>.atalaya</code>-Datei, verschlüsselt mit dem Passwort, das du wählst. Du entscheidest, wohin sie geht (ein Ordner, deine E-Mail, deine Cloud, ein USB-Stick). Ohne das Passwort kann sie niemand lesen, auch der Entwickler nicht.</li>
+<li><strong>Export als CSV oder Excel.</strong> Die Datei wird auf deinem Gerät erstellt und geht dorthin, wohin du willst. Diese Datei ist <strong>nicht verschlüsselt</strong>: bewahre sie sorgfältig auf.</li>
+<li><strong>Fehlerprotokoll und Beobachtungsmodus.</strong> Sie speichern nur technische Daten und Zahlen (Version, System, Art des Fehlers, Zeiten, wie oft erfolgreich gespeichert wird), <strong>nie Beträge, Kürzel, Notizen, Namen, Schlüssel oder persönliche Daten</strong>. Sie bleiben auf deinem Gerät und <strong>werden nur gesendet, wenn du auf „An den Entwickler senden“ tippst</strong>: Dein E-Mail-Programm öffnet sich mit dem Text, und du entscheidest, ob du ihn abschickst. Das Protokoll hat eine Höchstgröße und speichert nur den aktuellen und den vorherigen Start. Der Beobachtungsmodus ist standardmäßig ausgeschaltet, du schaltest ihn selbst ein, und er schaltet sich nach 7 Tagen von selbst aus.</li>
+<li><strong>Meinung senden und „Dem Entwickler schreiben“.</strong> Dein E-Mail-Programm öffnet sich; der Entwickler erhält deine Nachricht und deine E-Mail-Adresse nur, wenn du sie abschickst. Sie werden nur verwendet, um dir zu antworten.</li>
+<li><strong>Diagnose der Synchronisierung.</strong> Wenn du sie sendest, enthält sie die Version, das System und das Ergebnis der Prüfung (einschließlich der Adressen deines WLANs), nie deine Depots oder Buchungen. Sie wird ebenfalls mit deiner E-Mail gesendet und nur, wenn du sie abschickst.</li>
+<li><strong>Kurse über das Internet (nur wenn du sie einschaltest).</strong> Beim ersten Mal, wenn sie nötig wären, fragt Atalaya; bei „Jetzt nicht“ geht nichts raus, bis du sie unter Mehr → Verbindungen einschaltest. Bei „Einschalten“ holt Atalaya, um dir den Kurs deiner Wertpapiere zu zeigen, die Kurse <strong>von selbst, alle paar Minuten, solange du sie benutzt</strong>, direkt bei diesen Diensten: <strong>Kraken, Bitstamp und Bit2Me</strong> (Kryptowährungen, ohne Schlüssel); <strong>Binance</strong> (standardmäßig ausgeschaltet); <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo und Finnhub</strong> (Aktien, ETFs, Fonds und Indizes, mit dem Schlüssel, den du selbst unter Mehr → Verbindungen eingetragen hast); und <strong>OpenFIGI</strong>, um ein Wertpapier anhand seiner ISIN zu suchen. In jeder Anfrage steckt <strong>das Kürzel des Wertpapiers</strong> (zum Beispiel das einer Aktie oder eine ISIN), <strong>was du in die Wertpapiersuche schreibst</strong> und, wenn der Dienst ihn verwendet, <strong>dein Schlüssel</strong>; <strong>nie Mengen, Beträge, Buchungen, Notizen oder dein Name</strong>. Jeder Dienst sieht die Internetadresse (IP) deiner Verbindung und, wenn du deinen Schlüssel benutzt, <strong>kann er deine Wertpapierliste mit deinem Konto bei diesem Dienst verknüpfen</strong>, nach seinen eigenen Bedingungen. Alles läuft verschlüsselt (HTTPS, ohne Weiterleitungen zu folgen) und geht über keinen Atalaya-Server. Die Schlüssel werden im sicheren Schlüsselbund des Systems gespeichert (auf einem Computer ohne Schlüsselbund, nur wenn du es wählst, in einer Atalaya-Datei, die mit dem Schlüssel deiner Daten verschlüsselt ist) und die heruntergeladenen Kurse in einer eigenen verschlüsselten Datei; <strong>weder die Schlüssel noch die Kurse sind in den Sicherungen oder in der Synchronisierung enthalten</strong>. Du kannst alles mit dem Schalter unter Mehr → Verbindungen ausschalten, jeden Schlüssel entfernen und die gespeicherten Kurse löschen („Alle meine Daten löschen“ löscht sie ebenfalls); dann trägst du die Preise selbst ein.</li>
+</ol>
+<h2>5. Dateien der Bank oder des Brokers importieren</h2>
+<p>Die CSV- oder Excel-Datei, die du auswählst, <strong>wird nur auf deinem Gerät gelesen</strong>. Sie wird nirgendwohin gesendet, und es wird keine Kopie der Datei gespeichert: gespeichert werden, verschlüsselt, nur die Buchungen, die du in der Vorschau bestätigst.</p>
+<h2>6. Mikrofon (Diktieren von Notizen, optional)</h2>
+<p>Es wird nur benutzt, wenn du in einem Notizfeld auf das Mikrofon tippst. <strong>Atalaya nimmt deine Stimme nicht auf und speichert sie nicht.</strong> Die <strong>Spracherkennung deines Geräts</strong> wandelt sie in Text um: je nach Gerät kann sie das im Gerät selbst oder im Internet tun, auf den Servern dessen, der diesen Dienst anbietet (zum Beispiel Google), nach dessen eigenen Bedingungen. Der diktierte Text bleibt in deiner Notiz, verschlüsselt.</p>
+<h2>7. Fingerabdruck (Sperre, optional)</h2>
+<p>Den Fingerabdruck prüft das System des Geräts. <strong>Atalaya sieht deinen Fingerabdruck nicht und speichert ihn nicht.</strong></p>
+<h2>8. Android-Berechtigungen</h2>
+<ul>
+<li><strong>Netzwerk (INTERNET):</strong> um mit deinen Geräten in deinem WLAN zu synchronisieren und um die Kurse bei den Marktdatendiensten abzufragen (Abschnitt 4, Punkt 7). Atalaya hat keinen eigenen Server.</li>
+<li><strong>Mikrofon (RECORD_AUDIO):</strong> nur zum Diktieren von Notizen, und nur wenn du auf das Mikrofon tippst.</li>
+<li><strong>Fingerabdruck (USE_BIOMETRIC):</strong> nur wenn du die Sperre mit dem Fingerabdruck einschaltest.</li>
+<li><strong>WLAN-Hinweise (CHANGE_WIFI_MULTICAST_STATE):</strong> nur solange die Synchronisierung wartet, damit das Handy den Ruf deiner anderen Geräte im selben WLAN empfängt. Sie gibt keinen Zugriff auf Daten.</li>
+</ul>
+<p>Atalaya bittet nicht um Zugriff auf deine Kontakte, deinen Standort, deine Fotos oder Dateien: um eine Datei oder einen Ordner auszuwählen, nutzt es die Auswahl des Systems selbst.</p>
+<h2>9. Deine Rechte (DSGVO)</h2>
+<p>Da alles auf deinem Gerät ist, <strong>kontrollierst du deine Daten</strong>:</p>
+<ul>
+<li>Du kannst alles <strong>ansehen, ändern und exportieren</strong> (CSV, Excel oder Sicherung mit Passwort).</li>
+<li>Du kannst <strong>alles löschen</strong> unter Optionen → Daten und Sicherungen → „Alle meine Daten löschen“ (und, wenn du willst, auch die automatischen Sicherungen). Wenn du die App unter Android deinstallierst, werden auch ihre Daten vom Handy gelöscht.</li>
+<li>Der Entwickler <strong>hat keine Kopie deiner Daten</strong>, deshalb kann er sie weder sehen noch für dich löschen. Wenn du ihm eine E-Mail geschrieben hast, kannst du ihn unter <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a> bitten, sie zu löschen.</li>
+<li>Du kannst dich bei der Datenschutzbehörde deines Landes beschweren (in Deutschland die Datenschutzaufsichtsbehörde deines Bundeslandes oder der BfDI; in Spanien die Agencia Española de Protección de Datos).</li>
+</ul>
+<h2>10. Minderjährige</h2>
+<p>Atalaya ist nicht für Personen unter 18 Jahren gedacht. Es fragt weder nach dem Alter noch nach persönlichen Daten; das Einzige, was das Gerät verlässt, wenn die Kurse eingeschaltet sind, sind die Kürzel der Wertpapiere (und was gesucht wird), wie bei jeder anderen Person.</p>
+<h2>11. Hinweis</h2>
+<p>Atalaya bietet keine Anlageberatung an, ist kein Finanzinstitut, verwahrt dein Geld nicht, verbindet sich nicht mit deiner Bank oder deinem Broker und führt keine Geschäfte aus. Die Kurse stammen von externen Diensten und können verspätet oder fehlerhaft ankommen; die Indikatoren in den Diagrammen beschreiben nur die Vergangenheit und sind keine Kauf- oder Verkaufssignale.</p>
+<h2>12. Änderungen</h2>
+<p>Wenn sich diese Erklärung ändert, wird sie hier mit dem neuen Datum veröffentlicht und in der App unter „Neuigkeiten“ erzählt.</p>
+</div><hr><div lang="pt">
+<h1 id="pt">Política de privacidade do Atalaya</h1>
+<p>Última atualização: 13 de dezembro de 2026 · Aplica-se ao Atalaya 0.2.0 para Android, Linux e Windows.</p>
+<p>O Atalaya é uma app para registar e calcular os seus investimentos em ações, fundos, ETF e criptomoedas. Foi feita para que <strong>os seus dados fiquem consigo</strong>. Esta política explica, em palavras simples, o que se guarda, onde e quando sai alguma coisa do seu aparelho.</p>
+<h2>1. Quem é o responsável</h2>
+<ul>
+<li>Responsável: jon-niu, programador do Atalaya.</li>
+<li>Contacto: <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Resumo</h2>
+<ul>
+<li><strong>Sem conta, sem publicidade e sem ferramentas de análise ou rastreio.</strong> O Atalaya não vende os seus dados nem os usa para publicidade; só saem os códigos dos seus valores (e o que pesquisa) para os serviços de preços, se os ativar (secção 4, ponto 7).</li>
+<li><strong>Tudo se guarda apenas no seu aparelho, cifrado.</strong> Não existe nenhum servidor do Atalaya.</li>
+<li><strong>Nada sai sem que o tenha decidido:</strong> abrir o correio, partilhar um ficheiro ou uma cópia, ou sincronizar com os seus próprios aparelhos dentro da sua wifi. Depois de associar dois aparelhos, sincronizam-se sozinhos (sem perguntar de cada vez) quando estão na mesma wifi. A única exceção são os <strong>preços pela internet</strong> (secção 4, ponto 7): só depois de tocar em «Ativar» no aviso da primeira vez; então saem sozinhos, só com o código do valor e o que pesquisa (nunca as suas quantidades nem as suas operações), e desligam-se com um interruptor.</li>
+</ul>
+<h2>3. Que dados guarda o Atalaya e onde</h2>
+<table><thead><tr><th>Dados</th><th>Onde se guardam</th><th>Como se protegem</th></tr></thead><tbody>
+<tr><td>Carteiras, valores, operações, despesas, notas e preços que registar</td><td>Apenas no seu aparelho</td><td>Cifrados com AES-256 (AES-GCM). A chave está no porta-chaves seguro do sistema (Android Keystore; no Linux, o porta-chaves da sessão). Se um computador não tiver porta-chaves, a chave guarda-se num ficheiro que só o seu utilizador pode ler, e a app avisa-o.</td></tr>
+<tr><td>Perfil (o seu nome ou o da sua empresa, e o seu logótipo)</td><td>Apenas no seu aparelho</td><td>Cifrado juntamente com o resto. O logótipo guarda-se em pequeno e sem os dados da foto (localização, câmara).</td></tr>
+<tr><td>Cópias automáticas</td><td>Apenas no seu aparelho</td><td>Cifradas com a mesma chave. Guardam-se as 5 últimas e, à parte, as feitas antes de restaurar, apagar ou importar.</td></tr>
+<tr><td>Definições (idioma, tema, tamanho da letra, ajuda)</td><td>Apenas no seu aparelho</td><td>Preferências do sistema; não contêm dados dos seus investimentos.</td></tr>
+<tr><td>PIN do bloqueio (se o ativar)</td><td>Apenas no seu aparelho</td><td>Nunca em claro: apenas um resumo PBKDF2 com sal.</td></tr>
+</tbody></table>
+<p>No Android, o Atalaya <strong>exclui os seus dados da cópia na nuvem da Google e da transferência entre aparelhos</strong>, porque a chave não pode sair do telemóvel. Por isso, para mudar de telemóvel, use a <strong>cópia com palavra-passe</strong>.</p>
+<h2>4. Quando sai alguma coisa do seu aparelho</h2>
+<ol>
+<li><strong>Sincronizar com os seus aparelhos.</strong> Se associar o seu telemóvel e o seu computador (com um código de 6 dígitos), os seus dados viajam <strong>diretamente de um aparelho para o outro, dentro da sua wifi</strong>, cifrados de ponta a ponta. <strong>Não passam pela internet nem por nenhum servidor</strong>, e não é preciso conta. Por isso o Atalaya pede no Android a permissão de rede.</li>
+</ol>
+<p>   <strong>O que se vê na sua rede:</strong> depois de associar, os aparelhos sincronizam-se sozinhos quando estão na mesma wifi. Enquanto o ecrã Sincronizar estiver aberto, o nome do aparelho (o modelo do telemóvel ou o nome do computador) é anunciado na sua rede local para que o outro o encontre. No computador, o Atalaya escuta numa porta da rede local apenas enquanto houver aparelhos associados ou o ecrã Sincronizar estiver aberto, e só aceita endereços de redes privadas. «Apagar todos os meus dados» esquece também os aparelhos associados.</p>
+<ol>
+<li><strong>Cópia com palavra-passe.</strong> Se a guardar ou a partilhar, é um ficheiro <code>.atalaya</code> cifrado com a palavra-passe que escolher. Você decide para onde vai (uma pasta, o seu correio, a sua nuvem, uma pen). Sem a palavra-passe ninguém o pode ler, nem o programador.</li>
+<li><strong>Exportar para CSV ou Excel.</strong> O ficheiro cria-se no seu aparelho e vai para onde você escolher. Esse ficheiro <strong>não está cifrado</strong>: guarde-o com cuidado.</li>
+<li><strong>Registo de erros e modo de acompanhamento.</strong> Só guardam dados técnicos e números (versão, sistema, tipo de falha, tempos, quantas vezes se guarda bem), <strong>nunca montantes, símbolos, notas, nomes, chaves nem dados pessoais</strong>. Ficam no seu aparelho e <strong>só se enviam se tocar em «Enviar ao programador»</strong>: abre-se o seu programa de correio com o texto e você decide se o envia. O registo tem um tamanho máximo e só guarda a vez atual e a anterior. O modo de acompanhamento vem desligado, é você que o liga e desliga-se sozinho aos 7 dias.</li>
+<li><strong>Enviar opinião e «Escrever ao programador».</strong> Abre-se o seu programa de correio; o programador receberá a sua mensagem e o seu endereço de correio apenas se você a enviar. Usam-se só para lhe responder.</li>
+<li><strong>Diagnóstico da sincronização.</strong> Se o enviar, leva a versão, o sistema e o resultado da verificação (incluindo os endereços da sua wifi), nunca as suas carteiras nem operações. Também se envia com o seu correio e só se você o enviar.</li>
+<li><strong>Preços pela internet (só se os ativar).</strong> Na primeira vez que fossem necessários, o Atalaya pergunta; com «Agora não» não sai nada até os ativar em Mais → Ligações. Com «Ativar», para lhe mostrar o preço dos seus valores, o Atalaya pede as cotações <strong>sozinha, a cada poucos minutos enquanto a usa</strong>, diretamente a estes serviços: <strong>Kraken, Bitstamp e Bit2Me</strong> (criptomoedas, sem chave); <strong>Binance</strong> (desligado por defeito); <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo e Finnhub</strong> (ações, ETF, fundos e índices, com a chave que você tiver colocado em Mais → Ligações); e <strong>OpenFIGI</strong>, para procurar um valor pelo seu ISIN. Em cada pedido vai <strong>o código do valor</strong> (por exemplo, o de uma ação ou um ISIN), <strong>o que escrever na pesquisa de valores</strong> e, se esse serviço a usar, <strong>a sua chave</strong>; <strong>nunca quantidades, montantes, operações, notas nem o seu nome</strong>. Cada serviço vê o endereço de internet (IP) da sua ligação e, se usar a sua chave, <strong>pode associar a sua lista de valores à sua conta nesse serviço</strong>, com as suas próprias condições. Tudo vai cifrado (HTTPS, sem seguir redirecionamentos) e não passa por nenhum servidor do Atalaya. As chaves guardam-se no porta-chaves seguro do sistema (num computador sem porta-chaves, só se o escolher, num ficheiro do Atalaya cifrado com a chave dos seus dados) e as cotações descarregadas num ficheiro cifrado à parte; <strong>nem as chaves nem as cotações vão nas cópias nem na sincronização</strong>. Pode desligar tudo com o interruptor de Mais → Ligações, retirar qualquer chave e apagar as cotações guardadas («Apagar todos os meus dados» também as apaga); então regista você os preços.</li>
+</ol>
+<h2>5. Importar ficheiros do banco ou do corretor</h2>
+<p>O ficheiro CSV ou Excel que escolher <strong>lê-se apenas no seu aparelho</strong>. Não se envia para lado nenhum nem se guarda uma cópia do ficheiro: só se guardam, cifradas, as operações que você aprovar na pré-visualização.</p>
+<h2>6. Microfone (ditado de notas, opcional)</h2>
+<p>Só se usa se tocar no microfone num campo de notas. <strong>O Atalaya não grava nem guarda a sua voz.</strong> Converte-a em texto o <strong>reconhecimento de voz do seu aparelho</strong>: consoante o aparelho, pode fazê-lo dentro dele ou na internet, nos servidores de quem presta esse serviço (por exemplo, a Google), com as suas próprias condições. O texto ditado fica na sua nota, cifrado.</p>
+<h2>7. Impressão digital (bloqueio, opcional)</h2>
+<p>A impressão digital é verificada pelo sistema do aparelho. <strong>O Atalaya não vê nem guarda a sua impressão digital.</strong></p>
+<h2>8. Permissões do Android</h2>
+<ul>
+<li><strong>Rede (INTERNET):</strong> para sincronizar com os seus aparelhos dentro da sua wifi e para pedir as cotações aos serviços de dados de mercado (secção 4, ponto 7). O Atalaya não tem servidor próprio.</li>
+<li><strong>Microfone (RECORD_AUDIO):</strong> só para ditar notas, e só quando tocar no microfone.</li>
+<li><strong>Impressão digital (USE_BIOMETRIC):</strong> só se ativar o bloqueio com a impressão digital.</li>
+<li><strong>Avisos da wifi (CHANGE_WIFI_MULTICAST_STATE):</strong> só enquanto a sincronização estiver à espera, para que o telemóvel receba o chamamento dos seus outros aparelhos na mesma wifi. Não dá acesso a nenhum dado.</li>
+</ul>
+<p>O Atalaya não pede acesso aos seus contactos, localização, fotos nem ficheiros: para escolher um ficheiro ou uma pasta usa o seletor do próprio sistema.</p>
+<h2>9. Os seus direitos (RGPD)</h2>
+<p>Como tudo está no seu aparelho, <strong>você controla os seus dados</strong>:</p>
+<ul>
+<li>Pode <strong>ver, alterar e exportar</strong> tudo (CSV, Excel ou cópia com palavra-passe).</li>
+<li>Pode <strong>apagar tudo</strong> em Definições → Dados e cópias → «Apagar todos os meus dados» (e, se quiser, também as cópias automáticas). Desinstalar a app no Android também apaga os seus dados do telemóvel.</li>
+<li>O programador <strong>não tem cópia dos seus dados</strong>, por isso não os pode ver nem apagar por si. Se lhe escreveu um correio, pode pedir-lhe que o apague em <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a>.</li>
+<li>Pode apresentar reclamação à autoridade de proteção de dados do seu país (em Portugal, a Comissão Nacional de Proteção de Dados – CNPD; em Espanha, a Agencia Española de Protección de Datos).</li>
+</ul>
+<h2>10. Menores</h2>
+<p>O Atalaya não foi pensado para menores de 18 anos. Não pede a idade nem nenhum dado pessoal; a única coisa que sai do aparelho, se os preços estiverem ativados, são os códigos dos valores (e o que se pesquisa), como para qualquer pessoa.</p>
+<h2>11. Aviso</h2>
+<p>O Atalaya não presta aconselhamento em matéria de investimento, não é uma entidade financeira, não guarda o seu dinheiro, não se liga ao seu banco nem ao seu corretor e não faz operações. As cotações vêm de serviços externos e podem chegar com atraso ou com erros; os indicadores dos gráficos só descrevem o passado e não são sinais de compra ou venda.</p>
+<h2>12. Alterações</h2>
+<p>Se esta política mudar, será publicada aqui com a nova data e será contada em «Novidades» dentro da app.</p>
+</div><hr><div lang="it">
+<h1 id="it">Informativa sulla privacy di Atalaya</h1>
+<p>Ultimo aggiornamento: 13 dicembre 2026 · Valida per Atalaya 0.2.0 per Android, Linux e Windows.</p>
+<p>Atalaya è un’app per annotare e calcolare i tuoi investimenti in azioni, fondi, ETF e criptovalute. È fatta perché <strong>i tuoi dati restino con te</strong>. Questa informativa spiega, con parole semplici, cosa viene salvato, dove e quando qualcosa esce dal tuo dispositivo.</p>
+<h2>1. Chi è il responsabile</h2>
+<ul>
+<li>Responsabile: jon-niu, sviluppatore di Atalaya.</li>
+<li>Contatto: <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Riepilogo</h2>
+<ul>
+<li><strong>Nessun account, nessuna pubblicità e nessuno strumento di analisi o tracciamento.</strong> Atalaya non vende i tuoi dati né li usa per la pubblicità; verso i servizi di prezzi escono solo i codici dei tuoi titoli (e ciò che cerchi), se li attivi (paragrafo 4, punto 7).</li>
+<li><strong>Tutto viene salvato solo sul tuo dispositivo, cifrato.</strong> Non esiste nessun server di Atalaya.</li>
+<li><strong>Niente esce senza che tu l’abbia deciso:</strong> aprire la posta, condividere un file o una copia, o sincronizzare con i tuoi dispositivi all’interno del tuo wifi. Una volta collegati due dispositivi, si sincronizzano da soli (senza chiedere ogni volta) quando sono sullo stesso wifi. L’unica eccezione sono i <strong>prezzi via internet</strong> (paragrafo 4, punto 7): solo dopo che tocchi «Attiva» nell’avviso della prima volta; da quel momento escono da soli, solo con il codice del titolo e ciò che cerchi (mai le tue quantità né le tue operazioni), e si spengono con un interruttore.</li>
+</ul>
+<h2>3. Quali dati salva Atalaya e dove</h2>
+<table><thead><tr><th>Dati</th><th>Dove vengono salvati</th><th>Come sono protetti</th></tr></thead><tbody>
+<tr><td>Portafogli, titoli, operazioni, spese, note e prezzi che annoti</td><td>Solo sul tuo dispositivo</td><td>Cifrati con AES-256 (AES-GCM). La chiave è nel portachiavi sicuro del sistema (Android Keystore; su Linux, il portachiavi della sessione). Se un computer non ha il portachiavi, la chiave viene salvata in un file che solo il tuo utente può leggere, e l’app te lo segnala.</td></tr>
+<tr><td>Profilo (il tuo nome o quello della tua azienda, e il tuo logo)</td><td>Solo sul tuo dispositivo</td><td>Cifrato insieme al resto. Il logo viene salvato in piccolo e senza i dati della foto (posizione, fotocamera).</td></tr>
+<tr><td>Copie automatiche</td><td>Solo sul tuo dispositivo</td><td>Cifrate con la stessa chiave. Si conservano le ultime 5, e a parte quelle fatte prima di ripristinare, eliminare o importare.</td></tr>
+<tr><td>Impostazioni (lingua, tema, dimensione del testo, aiuto)</td><td>Solo sul tuo dispositivo</td><td>Preferenze del sistema; non contengono dati dei tuoi investimenti.</td></tr>
+<tr><td>PIN del blocco (se lo attivi)</td><td>Solo sul tuo dispositivo</td><td>Mai in chiaro: solo un riassunto PBKDF2 con sale.</td></tr>
+</tbody></table>
+<p>Su Android, Atalaya <strong>esclude i suoi dati dalla copia nel cloud di Google e dal trasferimento tra dispositivi</strong>, perché la chiave non può uscire dal telefono. Per questo, per cambiare telefono, usa la <strong>copia con password</strong>.</p>
+<h2>4. Quando qualcosa esce dal tuo dispositivo</h2>
+<ol>
+<li><strong>Sincronizzare con i tuoi dispositivi.</strong> Se colleghi il tuo telefono e il tuo computer (con un codice di 6 cifre), i tuoi dati viaggiano <strong>direttamente da un dispositivo all’altro, all’interno del tuo wifi</strong>, cifrati da un capo all’altro. <strong>Non passano da internet né da alcun server</strong>, e non serve un account. Per questo Atalaya chiede su Android il permesso di rete.</li>
+</ol>
+<p>   <strong>Cosa si vede nella tua rete:</strong> dopo il collegamento, i dispositivi si sincronizzano da soli quando sono sullo stesso wifi. Mentre la schermata Sincronizza è aperta, il nome del dispositivo (il modello del telefono o il nome del computer) viene annunciato nella tua rete locale perché l’altro lo trovi. Sul computer, Atalaya resta in ascolto su una porta della rete locale solo finché ci sono dispositivi collegati o la schermata Sincronizza è aperta, e accetta solo indirizzi di reti private. «Elimina tutti i miei dati» fa dimenticare anche i dispositivi collegati.</p>
+<ol>
+<li><strong>Copia con password.</strong> Se la salvi o la condividi, è un file <code>.atalaya</code> cifrato con la password che scegli. Sei tu a decidere dove va (una cartella, la tua posta, il tuo cloud, una chiavetta). Senza la password nessuno può leggerlo, nemmeno lo sviluppatore.</li>
+<li><strong>Esportare in CSV o Excel.</strong> Il file viene creato sul tuo dispositivo e va dove scegli tu. Quel file <strong>non è cifrato</strong>: conservalo con cura.</li>
+<li><strong>Registro errori e modalità monitoraggio.</strong> Salvano solo dati tecnici e numeri (versione, sistema, tipo di guasto, tempi, quante volte il salvataggio riesce), <strong>mai importi, simboli, note, nomi, chiavi né dati personali</strong>. Restano sul tuo dispositivo e <strong>vengono inviati solo se tocchi «Invia allo sviluppatore»</strong>: si apre il tuo programma di posta con il testo e sei tu a decidere se inviarlo. Il registro ha una dimensione massima e conserva solo la volta attuale e la precedente. La modalità monitoraggio è spenta di serie, la accendi tu e si spegne da sola dopo 7 giorni.</li>
+<li><strong>Invia un parere e «Scrivi allo sviluppatore».</strong> Si apre il tuo programma di posta; lo sviluppatore riceverà il tuo messaggio e il tuo indirizzo email solo se lo invii tu. Vengono usati solo per risponderti.</li>
+<li><strong>Diagnostica della sincronizzazione.</strong> Se la invii, contiene la versione, il sistema e il risultato del controllo (compresi gli indirizzi del tuo wifi), mai i tuoi portafogli né le tue operazioni. Viene inviata anch’essa con la tua posta e solo se la invii tu.</li>
+<li><strong>Prezzi via internet (solo se li attivi).</strong> La prima volta che servirebbero, Atalaya te lo chiede; con «Non ora» non esce nulla finché non li attivi in Altro → Connessioni. Con «Attiva», per mostrarti il prezzo dei tuoi titoli, Atalaya chiede le quotazioni <strong>da sola, ogni pochi minuti mentre la usi</strong>, direttamente a questi servizi: <strong>Kraken, Bitstamp e Bit2Me</strong> (criptovalute, senza chiave); <strong>Binance</strong> (spento di serie); <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo e Finnhub</strong> (azioni, ETF, fondi e indici, con la chiave che hai inserito tu in Altro → Connessioni); e <strong>OpenFIGI</strong>, per cercare un titolo tramite il suo ISIN. In ogni richiesta vanno <strong>il codice del titolo</strong> (per esempio quello di un’azione o un ISIN), <strong>ciò che scrivi nel cerca titoli</strong> e, se quel servizio la usa, <strong>la tua chiave</strong>; <strong>mai quantità, importi, operazioni, note né il tuo nome</strong>. Ogni servizio vede l’indirizzo internet (IP) della tua connessione e, se usi la tua chiave, <strong>può collegare il tuo elenco di titoli al tuo account presso quel servizio</strong>, con le sue condizioni. Tutto viaggia cifrato (HTTPS, senza seguire i reindirizzamenti) e non passa da nessun server di Atalaya. Le chiavi vengono salvate nel portachiavi sicuro del sistema (su un computer senza portachiavi, solo se lo scegli, in un file di Atalaya cifrato con la chiave dei tuoi dati) e le quotazioni scaricate in un file cifrato a parte; <strong>né le chiavi né le quotazioni finiscono nelle copie o nella sincronizzazione</strong>. Puoi spegnere tutto con l’interruttore di Altro → Connessioni, togliere qualsiasi chiave ed eliminare le quotazioni salvate («Elimina tutti i miei dati» le elimina anch’esso); a quel punto i prezzi li annoti tu.</li>
+</ol>
+<h2>5. Importare file della banca o del broker</h2>
+<p>Il file CSV o Excel che scegli <strong>viene letto solo sul tuo dispositivo</strong>. Non viene inviato da nessuna parte e non se ne conserva una copia: vengono salvate, cifrate, solo le operazioni che approvi nell’anteprima.</p>
+<h2>6. Microfono (dettatura delle note, facoltativo)</h2>
+<p>Si usa solo se tocchi il microfono in un campo di note. <strong>Atalaya non registra né salva la tua voce.</strong> La trasforma in testo il <strong>riconoscimento vocale del tuo dispositivo</strong>: a seconda del dispositivo, può farlo al suo interno o su internet, sui server di chi offre quel servizio (per esempio, Google), con le sue condizioni. Il testo dettato resta nella tua nota, cifrato.</p>
+<h2>7. Impronta digitale (blocco, facoltativo)</h2>
+<p>L’impronta la verifica il sistema del dispositivo. <strong>Atalaya non vede né salva la tua impronta.</strong></p>
+<h2>8. Permessi di Android</h2>
+<ul>
+<li><strong>Rete (INTERNET):</strong> per sincronizzare con i tuoi dispositivi all’interno del tuo wifi e per chiedere le quotazioni ai servizi di dati di mercato (paragrafo 4, punto 7). Atalaya non ha un server proprio.</li>
+<li><strong>Microfono (RECORD_AUDIO):</strong> solo per dettare le note, e solo quando tocchi il microfono.</li>
+<li><strong>Impronta (USE_BIOMETRIC):</strong> solo se attivi il blocco con l’impronta.</li>
+<li><strong>Avvisi del wifi (CHANGE_WIFI_MULTICAST_STATE):</strong> solo mentre la sincronizzazione è in attesa, perché il telefono riceva la chiamata dei tuoi altri dispositivi sullo stesso wifi. Non dà accesso a nessun dato.</li>
+</ul>
+<p>Atalaya non chiede accesso ai tuoi contatti, alla posizione, alle foto né ai file: per scegliere un file o una cartella usa il selettore del sistema stesso.</p>
+<h2>9. I tuoi diritti (GDPR)</h2>
+<p>Poiché tutto è sul tuo dispositivo, <strong>sei tu a controllare i tuoi dati</strong>:</p>
+<ul>
+<li>Puoi <strong>vedere, modificare ed esportare</strong> tutto (CSV, Excel o copia con password).</li>
+<li>Puoi <strong>eliminare tutto</strong> in Impostazioni → Dati e copie → «Elimina tutti i miei dati» (e, se vuoi, anche le copie automatiche). Disinstallare l’app su Android elimina anche i suoi dati dal telefono.</li>
+<li>Lo sviluppatore <strong>non ha una copia dei tuoi dati</strong>, quindi non può vederli né eliminarli al posto tuo. Se gli hai scritto una email, puoi chiedergli di cancellarla a <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a>.</li>
+<li>Puoi presentare reclamo all’autorità di protezione dei dati del tuo paese (in Italia, il Garante per la protezione dei dati personali; in Spagna, l’Agencia Española de Protección de Datos).</li>
+</ul>
+<h2>10. Minori</h2>
+<p>Atalaya non è pensata per i minori di 18 anni. Non chiede l’età né alcun dato personale; l’unica cosa che esce dal dispositivo, se si attivano i prezzi, sono i codici dei titoli (e ciò che si cerca), come per qualsiasi persona.</p>
+<h2>11. Avvertenza</h2>
+<p>Atalaya non offre consulenza in materia di investimenti, non è un ente finanziario, non custodisce il tuo denaro, non si collega alla tua banca né al tuo broker e non esegue operazioni. Le quotazioni arrivano da servizi esterni e possono arrivare in ritardo o con errori; gli indicatori dei grafici descrivono solo il passato e non sono segnali di acquisto o vendita.</p>
+<h2>12. Modifiche</h2>
+<p>Se questa informativa cambia, verrà pubblicata qui con la nuova data e raccontata in «Novità» dentro l’app.</p>
+</div><hr><div lang="id">
+<h1 id="id">Kebijakan privasi Atalaya</h1>
+<p>Terakhir diperbarui: 13 Desember 2026 · Berlaku untuk Atalaya 0.2.0 di Android, Linux, dan Windows.</p>
+<p>Atalaya adalah aplikasi untuk mencatat dan menghitung investasi Anda dalam saham, dana, ETF, dan aset kripto. Aplikasi ini dibuat agar <strong>data Anda tetap bersama Anda</strong>. Kebijakan ini menjelaskan, dengan kata-kata sederhana, apa yang disimpan, di mana, dan kapan ada sesuatu yang keluar dari perangkat Anda.</p>
+<h2>1. Siapa yang bertanggung jawab</h2>
+<ul>
+<li>Penanggung jawab: jon-niu, pengembang Atalaya.</li>
+<li>Kontak: <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a></li>
+</ul>
+<h2>2. Ringkasan</h2>
+<ul>
+<li><strong>Tanpa akun, tanpa iklan, dan tanpa alat analisis atau pelacakan.</strong> Atalaya tidak menjual data Anda dan tidak memakainya untuk iklan; yang keluar ke layanan harga hanyalah kode aset Anda (dan apa yang Anda cari), jika Anda mengaktifkannya (bagian 4, butir 7).</li>
+<li><strong>Semuanya disimpan hanya di perangkat Anda, terenkripsi.</strong> Tidak ada server Atalaya.</li>
+<li><strong>Tidak ada yang keluar tanpa keputusan Anda:</strong> membuka email, membagikan berkas atau cadangan, atau menyinkronkan dengan perangkat Anda sendiri di dalam wifi Anda. Setelah dua perangkat ditautkan, keduanya menyinkronkan diri sendiri (tanpa bertanya setiap kali) saat berada di wifi yang sama. Satu-satunya pengecualian adalah <strong>harga lewat internet</strong> (bagian 4, butir 7): hanya setelah Anda menekan “Aktifkan” pada pemberitahuan pertama; setelah itu harga diminta secara otomatis, hanya dengan kode aset dan apa yang Anda cari (tidak pernah jumlah atau transaksi Anda), dan dapat dimatikan dengan sebuah sakelar.</li>
+</ul>
+<h2>3. Data apa yang disimpan Atalaya dan di mana</h2>
+<table><thead><tr><th>Data</th><th>Di mana disimpan</th><th>Bagaimana dilindungi</th></tr></thead><tbody>
+<tr><td>Portofolio, aset, transaksi, biaya, catatan, dan harga yang Anda catat</td><td>Hanya di perangkat Anda</td><td>Dienkripsi dengan AES-256 (AES-GCM). Kuncinya ada di gantungan kunci aman milik sistem (Android Keystore; di Linux, gantungan kunci sesi). Jika komputer tidak punya gantungan kunci, kunci disimpan dalam berkas yang hanya bisa dibaca pengguna Anda, dan aplikasi memberi tahu Anda.</td></tr>
+<tr><td>Profil (nama Anda atau nama usaha Anda, dan logo Anda)</td><td>Hanya di perangkat Anda</td><td>Dienkripsi bersama data lainnya. Logo disimpan dalam ukuran kecil dan tanpa data foto (lokasi, kamera).</td></tr>
+<tr><td>Cadangan otomatis</td><td>Hanya di perangkat Anda</td><td>Dienkripsi dengan kunci yang sama. Disimpan 5 yang terakhir, dan terpisah yang dibuat sebelum memulihkan, menghapus, atau mengimpor.</td></tr>
+<tr><td>Pengaturan (bahasa, tema, ukuran huruf, bantuan)</td><td>Hanya di perangkat Anda</td><td>Preferensi sistem; tidak berisi data investasi Anda.</td></tr>
+<tr><td>PIN kunci (jika Anda menyalakannya)</td><td>Hanya di perangkat Anda</td><td>Tidak pernah dalam bentuk terbuka: hanya ringkasan PBKDF2 dengan garam.</td></tr>
+</tbody></table>
+<p>Di Android, Atalaya <strong>mengecualikan datanya dari cadangan awan Google dan dari pemindahan antarperangkat</strong>, karena kuncinya tidak boleh keluar dari ponsel. Karena itu, untuk berganti ponsel, gunakan <strong>cadangan dengan kata sandi</strong>.</p>
+<h2>4. Kapan ada yang keluar dari perangkat Anda</h2>
+<ol>
+<li><strong>Menyinkronkan dengan perangkat Anda.</strong> Jika Anda menautkan ponsel dan komputer Anda (dengan kode 6 angka), data Anda berpindah <strong>langsung dari satu perangkat ke perangkat lain, di dalam wifi Anda</strong>, terenkripsi dari ujung ke ujung. <strong>Data tidak melewati internet atau server mana pun</strong>, dan tidak perlu akun. Itulah sebabnya Atalaya meminta izin jaringan di Android.</li>
+</ol>
+<p>   <strong>Apa yang terlihat di jaringan Anda:</strong> setelah ditautkan, perangkat saling menyinkronkan diri saat berada di wifi yang sama. Selama layar Sinkronkan terbuka, nama perangkat (model ponsel atau nama komputer) diumumkan di jaringan lokal Anda agar perangkat lain dapat menemukannya. Di komputer, Atalaya mendengarkan pada sebuah port jaringan lokal hanya selama ada perangkat yang tertaut atau layar Sinkronkan terbuka, dan hanya menerima alamat jaringan pribadi. “Hapus semua dataku” juga membuat perangkat yang tertaut dilupakan.</p>
+<ol>
+<li><strong>Cadangan dengan kata sandi.</strong> Jika Anda menyimpan atau membagikannya, berkasnya berbentuk <code>.atalaya</code> yang dienkripsi dengan kata sandi pilihan Anda. Anda yang memutuskan ke mana berkas itu pergi (folder, email, awan Anda, flashdisk). Tanpa kata sandi, tidak ada yang bisa membacanya, termasuk pengembang.</li>
+<li><strong>Mengekspor ke CSV atau Excel.</strong> Berkas dibuat di perangkat Anda dan pergi ke tempat yang Anda pilih. Berkas itu <strong>tidak terenkripsi</strong>: simpan dengan hati-hati.</li>
+<li><strong>Log kesalahan dan mode pemantauan.</strong> Keduanya hanya menyimpan data teknis dan angka (versi, sistem, jenis kerusakan, waktu, berapa kali penyimpanan berhasil), <strong>tidak pernah jumlah uang, simbol, catatan, nama, kunci, atau data pribadi</strong>. Keduanya tetap di perangkat Anda dan <strong>hanya dikirim jika Anda menekan “Kirim ke pengembang”</strong>: program email Anda terbuka dengan teksnya dan Anda yang memutuskan apakah akan mengirimnya. Log memiliki ukuran maksimum dan hanya menyimpan sesi saat ini dan sesi sebelumnya. Mode pemantauan mati secara bawaan, Anda yang menyalakannya, dan mati sendiri setelah 7 hari.</li>
+<li><strong>Kirim masukan dan “Tulis ke pengembang”.</strong> Program email Anda terbuka; pengembang hanya akan menerima pesan dan alamat email Anda jika Anda mengirimnya. Keduanya hanya dipakai untuk membalas Anda.</li>
+<li><strong>Diagnosis sinkronisasi.</strong> Jika Anda mengirimkannya, isinya adalah versi, sistem, dan hasil pemeriksaan (termasuk alamat wifi Anda), tidak pernah portofolio atau transaksi Anda. Diagnosis ini juga dikirim lewat email Anda dan hanya jika Anda yang mengirimnya.</li>
+<li><strong>Harga lewat internet (hanya jika Anda mengaktifkannya).</strong> Pada saat pertama kali harga dibutuhkan, Atalaya bertanya; dengan “Nanti saja” tidak ada yang keluar sampai Anda mengaktifkannya di Lainnya → Koneksi. Dengan “Aktifkan”, untuk menampilkan harga aset Anda, Atalaya meminta kuotasi <strong>sendiri, setiap beberapa menit selama Anda memakainya</strong>, langsung ke layanan berikut: <strong>Kraken, Bitstamp, dan Bit2Me</strong> (aset kripto, tanpa kunci); <strong>Binance</strong> (mati secara bawaan); <strong>EODHD, Alpha Vantage, Twelve Data, Tiingo, dan Finnhub</strong> (saham, ETF, dana, dan indeks, dengan kunci yang Anda masukkan sendiri di Lainnya → Koneksi); dan <strong>OpenFIGI</strong>, untuk mencari aset lewat ISIN-nya. Setiap permintaan membawa <strong>kode aset</strong> (misalnya kode saham atau ISIN), <strong>apa yang Anda ketik di kotak pencarian aset</strong>, dan, jika layanan itu memakainya, <strong>kunci Anda</strong>; <strong>tidak pernah jumlah, nominal, transaksi, catatan, atau nama Anda</strong>. Setiap layanan melihat alamat internet (IP) koneksi Anda dan, jika Anda memakai kunci Anda, <strong>dapat mengaitkan daftar aset Anda dengan akun Anda di layanan itu</strong>, sesuai ketentuannya sendiri. Semuanya terenkripsi (HTTPS, tanpa mengikuti pengalihan) dan tidak melewati server Atalaya mana pun. Kunci disimpan di gantungan kunci aman milik sistem (di komputer tanpa gantungan kunci, hanya jika Anda memilihnya, di berkas Atalaya yang terenkripsi dengan kunci data Anda) dan kuotasi yang diunduh disimpan dalam berkas terenkripsi terpisah; <strong>baik kunci maupun kuotasi tidak ikut dalam cadangan atau sinkronisasi</strong>. Anda dapat mematikan semuanya dengan sakelar di Lainnya → Koneksi, menghapus kunci apa pun, dan menghapus kuotasi yang tersimpan (“Hapus semua dataku” juga menghapusnya); setelah itu Anda sendiri yang mencatat harga.</li>
+</ol>
+<h2>5. Mengimpor berkas dari bank atau pialang</h2>
+<p>Berkas CSV atau Excel yang Anda pilih <strong>dibaca hanya di perangkat Anda</strong>. Berkas itu tidak dikirim ke mana pun dan tidak ada salinannya yang disimpan: hanya transaksi yang Anda setujui di pratinjau yang disimpan, terenkripsi.</p>
+<h2>6. Mikrofon (dikte catatan, opsional)</h2>
+<p>Hanya dipakai jika Anda menyentuh mikrofon di kolom catatan. <strong>Atalaya tidak merekam dan tidak menyimpan suara Anda.</strong> Suara diubah menjadi teks oleh <strong>pengenalan suara milik perangkat Anda</strong>: tergantung perangkatnya, ini bisa dilakukan di dalam perangkat atau lewat internet, di server penyedia layanan itu (misalnya Google), sesuai ketentuannya sendiri. Teks hasil dikte tetap ada di catatan Anda, terenkripsi.</p>
+<h2>7. Sidik jari (kunci, opsional)</h2>
+<p>Sidik jari diperiksa oleh sistem perangkat. <strong>Atalaya tidak melihat dan tidak menyimpan sidik jari Anda.</strong></p>
+<h2>8. Izin Android</h2>
+<ul>
+<li><strong>Jaringan (INTERNET):</strong> untuk menyinkronkan dengan perangkat Anda di dalam wifi Anda dan untuk meminta kuotasi dari layanan data pasar (bagian 4, butir 7). Atalaya tidak punya server sendiri.</li>
+<li><strong>Mikrofon (RECORD_AUDIO):</strong> hanya untuk mendikte catatan, dan hanya saat Anda menyentuh mikrofon.</li>
+<li><strong>Sidik jari (USE_BIOMETRIC):</strong> hanya jika Anda menyalakan kunci dengan sidik jari.</li>
+<li><strong>Pengumuman wifi (CHANGE_WIFI_MULTICAST_STATE):</strong> hanya selama sinkronisasi menunggu, agar ponsel menerima panggilan dari perangkat Anda yang lain di wifi yang sama. Izin ini tidak memberi akses ke data apa pun.</li>
+</ul>
+<p>Atalaya tidak meminta akses ke kontak, lokasi, foto, atau berkas Anda: untuk memilih berkas atau folder, aplikasi memakai pemilih milik sistem itu sendiri.</p>
+<h2>9. Hak Anda (GDPR)</h2>
+<p>Karena semuanya ada di perangkat Anda, <strong>Anda yang mengendalikan data Anda</strong>:</p>
+<ul>
+<li>Anda dapat <strong>melihat, mengubah, dan mengekspor</strong> semuanya (CSV, Excel, atau cadangan dengan kata sandi).</li>
+<li>Anda dapat <strong>menghapus semuanya</strong> di Pengaturan → Data dan cadangan → “Hapus semua dataku” (dan, jika mau, juga cadangan otomatis). Mencopot aplikasi di Android juga menghapus datanya dari ponsel.</li>
+<li>Pengembang <strong>tidak memiliki salinan data Anda</strong>, sehingga tidak bisa melihat atau menghapusnya untuk Anda. Jika Anda pernah mengirim email kepadanya, Anda dapat memintanya menghapus email itu di <a href="mailto:ertz74440@gmail.com">ertz74440@gmail.com</a>.</li>
+<li>Di Uni Eropa, Anda dapat mengajukan keluhan kepada otoritas perlindungan data di negara Anda. Di Indonesia, menurut Undang-Undang Pelindungan Data Pribadi (UU PDP), Anda dapat mengajukan keluhan kepada kementerian yang berwenang (Kementerian Komunikasi dan Digital).</li>
+</ul>
+<h2>10. Anak di bawah umur</h2>
+<p>Atalaya tidak dirancang untuk orang di bawah 18 tahun. Aplikasi ini tidak meminta usia atau data pribadi apa pun; satu-satunya yang keluar dari perangkat, jika harga diaktifkan, adalah kode aset (dan apa yang dicari), sama seperti untuk siapa pun.</p>
+<h2>11. Pemberitahuan</h2>
+<p>Atalaya tidak memberikan nasihat investasi, bukan lembaga keuangan, tidak menyimpan uang Anda, tidak terhubung ke bank atau pialang Anda, dan tidak melakukan transaksi. Kuotasi berasal dari layanan luar dan dapat terlambat atau keliru; indikator pada grafik hanya menggambarkan masa lalu dan bukan sinyal beli atau jual.</p>
+<h2>12. Perubahan</h2>
+<p>Jika kebijakan ini berubah, kebijakan baru akan dipublikasikan di sini dengan tanggal baru dan dijelaskan di “Yang baru” di dalam aplikasi.</p>
+</div>
+</main>
+</body>
+</html>
